@@ -31,7 +31,7 @@ git clone https://github.com/susususie/susu-xingmangtree "$dst"
 脚本目录即本文件所在目录，执行：
 
 ```powershell
-python "<skill_dir>\scripts\susu_tree.py" --photos-dir "D:\苏苏" --headline "送给苏苏的圣诞礼物"
+python "<skill_dir>\scripts\susu_tree.py" --photos-dir "<照片文件夹>" --headline "送给你的圣诞礼物"
 ```
 
 macOS / Linux 用 `python3 "<skill_dir>/scripts/susu_tree.py" ...`。
@@ -58,8 +58,8 @@ macOS / Linux 用 `python3 "<skill_dir>/scripts/susu_tree.py" ...`。
 
 - `--photos-dir` 照片文件夹，递归收集 jpg/png/webp/tif/bmp/gif；超过 21 张时按「像素面积 → 文件体积」降序取前 21，其余在 `DROPPED` 中列出。
 - `--photo` 单张照片，可重复；与 `--photos-dir` 合计仍以 21 张为上限。
-- `--headline` 首页大标题，`\n` 换行；默认「送给苏苏的圣诞礼物」。
-- `--subtitle` 副标题；`--title-prefix` 照片球标题前缀，默认「苏苏」，产出「苏苏 · 01」这种编号，传空串则不重写。
+- `--headline` 首页大标题，`\n` 换行；默认「送给你的圣诞礼物」。
+- `--subtitle` 副标题；`--title-prefix` 照片球标题前缀，默认空（沿用原文件名），传「某某」产出「某某 · 01」这种编号。
 - `--theme` `classic`/`gold` 金色（默认）、`champagne` 鎏金星夜、`rose` 樱花粉、`ice` 冰雪蓝。
 - `--shape` 初始形态 `tree`/`cloud`/`ring`/`heart`；`--bell`/`--no-bell` 轻铃音。
 - `--tree-brightness` `--cloud-brightness` `--glow` `--twinkle` 光效百分比。

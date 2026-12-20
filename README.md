@@ -18,7 +18,7 @@
 | 无摄像头可用 | 鼠标拖拽旋转、滚轮缩放、点照片球看大图 |
 | 四套配色 | 金色（默认，松绿暖金）/ 鎏金星夜 / 樱花粉 / 冰雪蓝 |
 | 一键入口 | 桌面 `.lnk` 快捷方式 + 目录内 `点我打开圣诞树.bat`，双击自动起本地服务并打开浏览器 |
-| 纯本地 | 照片不出本机，HTTP 服务只监听 `127.0.0.1` |
+| 纯本地 | 照片只在本机复制到部署目录，不上传、不进 Git 仓库；HTTP 服务只监听 `127.0.0.1` |
 
 ## 环境要求
 
@@ -45,8 +45,8 @@ git clone https://github.com/susususie/susu-xingmangtree D:\tools\susu-xingmangt
 
 ```powershell
 python "D:\tools\susu-xingmangtree\scripts\susu_tree.py" `
-  --photos-dir "D:\苏苏" `
-  --headline "送给苏苏的圣诞礼物"
+  --photos-dir "D:\我的照片" `
+  --headline "送给你的圣诞礼物"
 ```
 
 装到技能目录后，路径换成技能目录即可。macOS / Linux 用 `python3`。
@@ -62,10 +62,10 @@ python "D:\tools\susu-xingmangtree\scripts\susu_tree.py" `
 python .\scripts\susu_tree.py --refresh --theme rose
 
 # 只改首页大标题
-python .\scripts\susu_tree.py --refresh --headline "2026，苏苏的圣诞"
+python .\scripts\susu_tree.py --refresh --headline "2026，我的圣诞"
 
 # 换一批照片
-python .\scripts\susu_tree.py --photos-dir "D:\新的照片" --headline "苏苏的圣诞 2026"
+python .\scripts\susu_tree.py --photos-dir "D:\新的照片" --headline "我的圣诞 2026"
 
 # 指定单张照片，不建快捷方式、不弹浏览器
 python .\scripts\susu_tree.py --photo "D:\a.jpg" --no-shortcut --no-open
@@ -77,9 +77,9 @@ python .\scripts\susu_tree.py --photo "D:\a.jpg" --no-shortcut --no-open
 | :--- | :--- |
 | `--photos-dir <目录>` | 照片文件夹，递归收 jpg/png/webp/tif/bmp/gif，超 21 张按分辨率×体积取前 21 |
 | `--photo <文件>` | 单张照片，可重复 |
-| `--headline <文本>` | 首页大标题，`\n` 换行，默认「送给苏苏的圣诞礼物」 |
+| `--headline <文本>` | 首页大标题，`\n` 换行，默认「送给你的圣诞礼物」 |
 | `--subtitle <文本>` | 首页副标题 |
-| `--title-prefix <文本>` | 照片球标题前缀，默认「苏苏」，传空串则不重写 |
+| `--title-prefix <文本>` | 照片球标题前缀，默认不重写（用原文件名）；传「某某」即变成「某某 · 01」 |
 | `--theme <配色>` | `classic`/`gold` 金色（默认）、`champagne` 鎏金星夜、`rose` 樱花粉、`ice` 冰雪蓝 |
 | `--shape <形态>` | 初始形态 `tree`/`cloud`/`ring`/`heart` |
 | `--bell` / `--no-bell` | 轻铃音 |

@@ -25,7 +25,7 @@ MAX_PHOTOS = 21
 THEMES = ("classic", "ice", "rose", "champagne")
 THEME_ALIASES = {"gold": "classic", "金色": "classic"}
 DEFAULT_THEME = "classic"  # 原版「松绿暖金」：绿树身 + 暖金灯光，即初始金色外观
-DEFAULT_HEADLINE = "送给苏苏的圣诞礼物"
+DEFAULT_HEADLINE = "送给你的圣诞礼物"
 
 
 def log(msg):
@@ -319,7 +319,7 @@ def parse_args(argv=None):
     ap.add_argument("--theme", choices=sorted(THEMES) + ["gold"],
                     help="配色：classic/gold 松绿暖金（默认金色）、champagne 鎏金星夜、rose 樱花粉、ice 冰雪蓝")
     ap.add_argument("--shape", choices=["tree", "cloud", "ring", "heart"])
-    ap.add_argument("--title-prefix", default="苏苏", help="照片球标题前缀，传空字符串则不重写")
+    ap.add_argument("--title-prefix", default="", help="照片球标题前缀，默认空（沿用原文件名）；传「某某」则产出「某某 · 01」")
     ap.add_argument("--max-photos", type=int, default=MAX_PHOTOS)
     ap.add_argument("--dest", default=str(Path(os.path.expanduser("~")) / "Desktop" / "拾光圣诞"))
     ap.add_argument("--shortcut-name", default="拾光圣诞树")
