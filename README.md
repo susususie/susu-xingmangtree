@@ -4,6 +4,8 @@
 
 > 这是一个可直接被 AI 助手（豆包 / Claude / ChatGPT 等）读取并执行的 **Skill 仓库**：根目录的 `SKILL.md` 就是技能说明，仓库自带底层网页与部署器，`git clone` 完就能跑。
 
+![苏苏星芒树预览](docs/preview.png)
+
 ---
 
 ## 效果一览
@@ -106,6 +108,7 @@ susu-xingmangtree/
 ├─ SKILL.md                      # 技能说明（AI 读取执行）
 ├─ README.md
 ├─ install.ps1                   # 一键装进本机豆包技能目录
+├─ docs/preview.png              # 预览图
 ├─ scripts/susu_tree.py          # 编排脚本：挑图 → 部署 → 改标题 → 建快捷方式 → 校验 → 开浏览器
 ├─ references/prompts.md         # 可复制的自然语言提示词
 └─ vendor/shiguang-christmas-tree/
@@ -130,6 +133,10 @@ susu-xingmangtree/
 
 **Q：端口 5173 被占用？**
 自动顺延到下一个空闲端口，以输出里的 `URL=` 为准。
+
+## 来源与署名
+
+页面本体（`vendor/shiguang-christmas-tree/assets/app`）来自抖音博主「**汽修二班瞳**」免费分享的版本，页脚署名原样保留。原作者明确 **免费分享、禁止倒卖**：本仓库只做本地部署编排与个性化，同样免费开放，请勿用于售卖或付费分发。
 
 ## 第三方组件
 
